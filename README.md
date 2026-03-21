@@ -1,2 +1,3 @@
-# simple-fintech-app-gr8y
-Automated issue comment bot repository
+# Simple Fintech App Gr8Y
+
+Automated issue comment bot repository.
